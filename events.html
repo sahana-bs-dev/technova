@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Technical events schedule for TECHNOVA.">
+  <title>Events Schedule | TECHNOVA</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="TECHNOVA home">
+        <img src="images/logo.png" alt="TECHNOVA logo" width="44" height="44">
+        <span class="brand-text"><strong data-fest="name">TECHNOVA</strong><small>Technical Fest</small></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">&#9776;</button>
+      <nav aria-label="Main navigation">
+        <div class="nav-menu" id="nav-menu">
+          <a href="index.html">Home</a>
+          <a href="events.html" aria-current="page">Events</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+          <a class="btn btn-primary btn-sm" href="register.html">Register Now</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+    <section class="page-banner">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Events</p>
+        <h1><span class="gradient-text">Events Schedule</span></h1>
+        <p>Eight competitions across coding, hardware, web development, research and more. Pick the ones that match your skills.</p>
+      </div>
+    </section>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Introduction</span>
+          <h2>Compete. Learn. Win.</h2>
+          <p>Every event is designed to reward creativity, teamwork and clear thinking. You can register for more than one event as long as the timings do not clash.</p>
+        </div>
+        <div class="table-wrap reveal">
+          <table>
+            <caption>Sample schedule. Days, timings and venues are placeholders and will be confirmed by the organising committee.</caption>
+            <thead>
+              <tr><th scope="col">No.</th><th scope="col">Event name</th><th scope="col">Category</th><th scope="col">Date</th><th scope="col">Time</th><th scope="col">Venue</th></tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td class="num">01</td>
+              <td class="name">Coding Competition</td>
+              <td><span class="badge badge-coding">Coding</span></td>
+              <td>Day 1</td>
+              <td>10:00 AM</td>
+              <td>Computer Lab 1</td>
+            </tr>
+            <tr>
+              <td class="num">02</td>
+              <td class="name">Hackathon</td>
+              <td><span class="badge badge-coding">Coding</span></td>
+              <td>Day 1</td>
+              <td>11:30 AM</td>
+              <td>Seminar Hall</td>
+            </tr>
+            <tr>
+              <td class="num">03</td>
+              <td class="name">Web Development Challenge</td>
+              <td><span class="badge badge-web">Web</span></td>
+              <td>Day 1</td>
+              <td>02:00 PM</td>
+              <td>Computer Lab 2</td>
+            </tr>
+            <tr>
+              <td class="num">04</td>
+              <td class="name">Paper Presentation</td>
+              <td><span class="badge badge-research">Research</span></td>
+              <td>Day 1</td>
+              <td>03:30 PM</td>
+              <td>Conference Room</td>
+            </tr>
+            <tr>
+              <td class="num">05</td>
+              <td class="name">Project Expo</td>
+              <td><span class="badge badge-expo">Expo</span></td>
+              <td>Day 2</td>
+              <td>10:00 AM</td>
+              <td>Exhibition Area</td>
+            </tr>
+            <tr>
+              <td class="num">06</td>
+              <td class="name">Robotics Challenge</td>
+              <td><span class="badge badge-hardware">Hardware</span></td>
+              <td>Day 2</td>
+              <td>11:00 AM</td>
+              <td>Main Arena</td>
+            </tr>
+            <tr>
+              <td class="num">07</td>
+              <td class="name">Technical Quiz</td>
+              <td><span class="badge badge-quiz">Quiz</span></td>
+              <td>Day 2</td>
+              <td>02:00 PM</td>
+              <td>Auditorium</td>
+            </tr>
+            <tr>
+              <td class="num">08</td>
+              <td class="name">Debugging Competition</td>
+              <td><span class="badge badge-coding">Coding</span></td>
+              <td>Day 2</td>
+              <td>03:30 PM</td>
+              <td>Computer Lab 1</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Day 1 and Day 2 refer to the two fest days (<span data-fest="date">12&ndash;13 March 2027</span>, placeholder).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Event details</span>
+          <h2>Rules at a glance</h2>
+          <p>Click an event to expand its details.</p>
+        </div>
+        <div class="accordion">
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Coding Competition <span class="badge badge-coding" style="margin-left:auto;margin-right:.6rem">Coding</span></button><div class="acc-panel"><p>Three rounds: aptitude, debugging-style MCQs and a timed programming round. Any common language is allowed.</p><p style="margin-top:.5rem;color:var(--muted)"><strong>Team size:</strong> Individual</p></div></div>
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Hackathon <span class="badge badge-coding" style="margin-left:auto;margin-right:.6rem">Coding</span></button><div class="acc-panel"><p>Build a working prototype for a given problem statement and present it to the judges.</p><p style="margin-top:.5rem;color:var(--muted)"><strong>Team size:</strong> 2 - 4 members</p></div></div>
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Web Development Challenge <span class="badge badge-web" style="margin-left:auto;margin-right:.6rem">Web</span></button><div class="acc-panel"><p>Create a responsive web page from a design brief using HTML, CSS and JavaScript only.</p><p style="margin-top:.5rem;color:var(--muted)"><strong>Team size:</strong> 1 - 2 members</p></div></div>
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Paper Presentation <span class="badge badge-research" style="margin-left:auto;margin-right:.6rem">Research</span></button><div class="acc-panel"><p>Present a 7-minute technical paper followed by questions from the panel.</p><p style="margin-top:.5rem;color:var(--muted)"><strong>Team size:</strong> 1 - 2 members</p></div></div>
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Project Expo <span class="badge badge-expo" style="margin-left:auto;margin-right:.6rem">Expo</span></button><div class="acc-panel"><p>Showcase a working project or prototype to visitors and a judging panel.</p><p style="margin-top:.5rem;color:var(--muted)"><strong>Team size:</strong> 1 - 4 members</p></div></div>
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Robotics Challenge <span class="badge badge-hardware" style="margin-left:auto;margin-right:.6rem">Hardware</span></button><div class="acc-panel"><p>Drive your bot through an obstacle course. Bot dimension and weight limits will be shared with registered teams.</p><p style="margin-top:.5rem;color:var(--muted)"><strong>Team size:</strong> 2 - 3 members</p></div></div>
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Technical Quiz <span class="badge badge-quiz" style="margin-left:auto;margin-right:.6rem">Quiz</span></button><div class="acc-panel"><p>A multi-round quiz on computing, electronics and current technology.</p><p style="margin-top:.5rem;color:var(--muted)"><strong>Team size:</strong> 2 members</p></div></div>
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Debugging Competition <span class="badge badge-coding" style="margin-left:auto;margin-right:.6rem">Coding</span></button><div class="acc-panel"><p>Find and fix the bugs in the given programs within the time limit.</p><p style="margin-top:.5rem;color:var(--muted)"><strong>Team size:</strong> Individual</p></div></div>
+        </div>
+        <p style="text-align:center;margin-top:2.2rem"><a class="btn btn-primary" href="register.html">Register for events</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <a class="brand" href="index.html"><img src="images/logo.png" alt="" width="44" height="44"><span class="brand-text"><strong data-fest="name">TECHNOVA</strong></span></a>
+        <p style="margin-top:1rem"><span data-fest="college">GSSS Institute of Engineering and Technology for Women</span>, Mysuru.<br><span data-fest="department">Department of Computer Science and Engineering</span>.</p>
+      </section>
+      <section>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events schedule</a></li>
+          <li><a href="register.html">Registration</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h4>Get in touch</h4>
+        <ul>
+          <li>Email: fest@example.edu <small>(placeholder)</small></li>
+          <li>Phone: +91 XXXXX XXXXX <small>(placeholder)</small></li>
+          <li>Fest dates: <span data-fest="date">12&ndash;13 March 2027</span> <small>(placeholder)</small></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">&copy; <span data-year>2026</span> <span data-fest="name">TECHNOVA</span> &middot; Academic demonstration for Web Technology Laboratory (BCSL504), Assignment 1 &middot; USN 4GW24CS080</div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/jquery-effects.js"></script>
+</body>
+</html>

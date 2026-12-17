@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Photo gallery of technical fest events.">
+  <title>Gallery | TECHNOVA</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="TECHNOVA home">
+        <img src="images/logo.png" alt="TECHNOVA logo" width="44" height="44">
+        <span class="brand-text"><strong data-fest="name">TECHNOVA</strong><small>Technical Fest</small></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">&#9776;</button>
+      <nav aria-label="Main navigation">
+        <div class="nav-menu" id="nav-menu">
+          <a href="index.html">Home</a>
+          <a href="events.html">Events</a>
+          <a href="gallery.html" aria-current="page">Gallery</a>
+          <a href="contact.html">Contact</a>
+          <a class="btn btn-primary btn-sm" href="register.html">Register Now</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+    <section class="page-banner">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p>
+        <h1><span class="gradient-text">Gallery</span></h1>
+        <p>Moments from competitions, workshops and team projects. Click any image to enlarge it.</p>
+      </div>
+    </section>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter gallery">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="coding">Coding</button>
+          <button class="filter-btn" data-filter="hardware">Robotics</button>
+          <button class="filter-btn" data-filter="showcase">Showcase</button>
+          <button class="filter-btn" data-filter="event">Events</button>
+        </div>
+        <div class="gallery-grid">
+        <figure class="gallery-item" data-cat="event" tabindex="0" role="button" aria-label="Open Technical event">
+          <img src="images/event.jpg" alt="Technical event illustration" loading="lazy">
+          <figcaption>Technical event</figcaption>
+        </figure>
+        <figure class="gallery-item" data-cat="coding" tabindex="0" role="button" aria-label="Open Coding competition">
+          <img src="images/coding.jpg" alt="Coding competition illustration" loading="lazy">
+          <figcaption>Coding competition</figcaption>
+        </figure>
+        <figure class="gallery-item" data-cat="hardware" tabindex="0" role="button" aria-label="Open Robotics challenge">
+          <img src="images/robotics.jpg" alt="Robotics challenge illustration" loading="lazy">
+          <figcaption>Robotics challenge</figcaption>
+        </figure>
+        <figure class="gallery-item" data-cat="coding" tabindex="0" role="button" aria-label="Open Hackathon">
+          <img src="images/hackathon.jpg" alt="Hackathon illustration" loading="lazy">
+          <figcaption>Hackathon</figcaption>
+        </figure>
+        <figure class="gallery-item" data-cat="showcase" tabindex="0" role="button" aria-label="Open Project exhibition">
+          <img src="images/expo.jpg" alt="Project exhibition illustration" loading="lazy">
+          <figcaption>Project exhibition</figcaption>
+        </figure>
+        <figure class="gallery-item" data-cat="showcase" tabindex="0" role="button" aria-label="Open Team collaboration">
+          <img src="images/team.jpg" alt="Team collaboration illustration" loading="lazy">
+          <figcaption>Team collaboration</figcaption>
+        </figure>
+        <figure class="gallery-item" data-cat="coding" tabindex="0" role="button" aria-label="Open Web development challenge">
+          <img src="images/web.jpg" alt="Web development challenge illustration" loading="lazy">
+          <figcaption>Web development challenge</figcaption>
+        </figure>
+        <figure class="gallery-item" data-cat="showcase" tabindex="0" role="button" aria-label="Open Paper presentation">
+          <img src="images/paper.jpg" alt="Paper presentation illustration" loading="lazy">
+          <figcaption>Paper presentation</figcaption>
+        </figure>
+        </div>
+        <p class="note">These are original illustration placeholders. Replace the files in <code>images/</code> with real fest photographs (keep the same file names).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <a class="brand" href="index.html"><img src="images/logo.png" alt="" width="44" height="44"><span class="brand-text"><strong data-fest="name">TECHNOVA</strong></span></a>
+        <p style="margin-top:1rem"><span data-fest="college">GSSS Institute of Engineering and Technology for Women</span>, Mysuru.<br><span data-fest="department">Department of Computer Science and Engineering</span>.</p>
+      </section>
+      <section>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events schedule</a></li>
+          <li><a href="register.html">Registration</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h4>Get in touch</h4>
+        <ul>
+          <li>Email: fest@example.edu <small>(placeholder)</small></li>
+          <li>Phone: +91 XXXXX XXXXX <small>(placeholder)</small></li>
+          <li>Fest dates: <span data-fest="date">12&ndash;13 March 2027</span> <small>(placeholder)</small></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">&copy; <span data-year>2026</span> <span data-fest="name">TECHNOVA</span> &middot; Academic demonstration for Web Technology Laboratory (BCSL504), Assignment 1 &middot; USN 4GW24CS080</div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/jquery-effects.js"></script>
+</body>
+</html>

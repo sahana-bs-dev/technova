@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TECHNOVA - technical fest of GSSS Institute of Engineering and Technology for Women, Mysuru.">
+  <title>Home | TECHNOVA</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="TECHNOVA home">
+        <img src="images/logo.png" alt="TECHNOVA logo" width="44" height="44">
+        <span class="brand-text"><strong data-fest="name">TECHNOVA</strong><small>Technical Fest</small></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">&#9776;</button>
+      <nav aria-label="Main navigation">
+        <div class="nav-menu" id="nav-menu">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="events.html">Events</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+          <a class="btn btn-primary btn-sm" href="register.html">Register Now</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="college-line"><img src="images/college-logo.png" alt="College logo placeholder"><span><span data-fest="college">GSSS Institute of Engineering and Technology for Women</span>, Mysuru</span></span>
+        <img class="hero-logo" src="images/logo.png" alt="TECHNOVA fest logo">
+        <h1><span class="gradient-text">INNOVATE. CREATE. COMPETE.</span></h1>
+        <p class="lead"><strong data-fest="name">TECHNOVA</strong> is the annual technical fest of the <span data-fest="department">Department of Computer Science and Engineering</span>: two days of coding, building and ideas.</p>
+        <div class="hero-meta">
+          <span class="chip">&#128197; <span data-fest="date">12&ndash;13 March 2027</span> <small>(placeholder date)</small></span>
+          <span class="chip">&#128205; <span data-fest="venue">College Campus, Mysuru (venue to be confirmed)</span></span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="register.html">Register Now</a>
+          <a class="btn btn-ghost" href="events.html">Explore Events</a>
+        </div>
+        <div class="countdown" id="countdown" aria-live="off" aria-label="Countdown to the fest">
+          <div class="time-box"><strong id="cd-days">00</strong><span>Days</span></div>
+          <div class="time-box"><strong id="cd-hours">00</strong><span>Hours</span></div>
+          <div class="time-box"><strong id="cd-mins">00</strong><span>Minutes</span></div>
+          <div class="time-box"><strong id="cd-secs">00</strong><span>Seconds</span></div>
+        </div>
+        <p class="countdown-note">Counting down to the placeholder start date. Update it in <code>js/script.js</code>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <span class="eyebrow">About the fest</span>
+          <h2>A stage for <span class="gradient-text">technology and talent</span></h2>
+          <p><strong data-fest="name">TECHNOVA</strong> brings students together to compete, collaborate and learn. From hackathons to robotics and paper presentations, every event is designed to test problem-solving and creativity.</p>
+          <ul class="tick-list">
+            <li>Eight technical events across coding, hardware, web and research</li>
+            <li>Open to students of all engineering branches</li>
+            <li>Mentorship, certificates and recognition for winners</li>
+          </ul>
+          <p style="margin-top:1.2rem"><a class="btn btn-ghost btn-sm" href="contact.html">Contact the organisers</a></p>
+        </div>
+        <img class="reveal" src="images/event.jpg" alt="Illustration of a fest stage with lights" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Featured events</span>
+          <h2>Pick your challenge</h2>
+          <p>A few of the flagship competitions. See the full schedule on the events page.</p>
+        </div>
+        <div class="grid grid-4">
+        <article class="glass-card event-card reveal">
+          <div class="event-thumb"><img src="images/hackathon.jpg" alt="Hackathon illustration" loading="lazy"></div>
+          <div class="event-body">
+            <h3>Hackathon</h3>
+            <p>Teams build a working prototype for a real-world problem statement and pitch it to a panel of judges.</p>
+            <div class="meter-label"><span>Challenge level</span><span>90%</span></div>
+            <div class="meter" role="img" aria-label="Challenge level 90 percent"><span class="meter-fill" data-level="90"></span></div>
+            <a href="events.html">View schedule &rarr;</a>
+          </div>
+        </article>
+        <article class="glass-card event-card reveal">
+          <div class="event-thumb"><img src="images/coding.jpg" alt="Coding Competition illustration" loading="lazy"></div>
+          <div class="event-body">
+            <h3>Coding Competition</h3>
+            <p>Solve algorithmic problems against the clock in a multi-round contest open to all branches.</p>
+            <div class="meter-label"><span>Challenge level</span><span>75%</span></div>
+            <div class="meter" role="img" aria-label="Challenge level 75 percent"><span class="meter-fill" data-level="75"></span></div>
+            <a href="events.html">View schedule &rarr;</a>
+          </div>
+        </article>
+        <article class="glass-card event-card reveal">
+          <div class="event-thumb"><img src="images/robotics.jpg" alt="Robotics Challenge illustration" loading="lazy"></div>
+          <div class="event-body">
+            <h3>Robotics Challenge</h3>
+            <p>Design and drive your bot through an obstacle arena testing speed, control and engineering.</p>
+            <div class="meter-label"><span>Challenge level</span><span>85%</span></div>
+            <div class="meter" role="img" aria-label="Challenge level 85 percent"><span class="meter-fill" data-level="85"></span></div>
+            <a href="events.html">View schedule &rarr;</a>
+          </div>
+        </article>
+        <article class="glass-card event-card reveal">
+          <div class="event-thumb"><img src="images/web.jpg" alt="Web Development Challenge illustration" loading="lazy"></div>
+          <div class="event-body">
+            <h3>Web Development Challenge</h3>
+            <p>Turn a design brief into a responsive working website using HTML, CSS and JavaScript.</p>
+            <div class="meter-label"><span>Challenge level</span><span>70%</span></div>
+            <div class="meter" role="img" aria-label="Challenge level 70 percent"><span class="meter-fill" data-level="70"></span></div>
+            <a href="events.html">View schedule &rarr;</a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Why participate</span>
+          <h2>More than a competition</h2>
+        </div>
+        <div class="grid grid-4">
+        <article class="glass-card feature reveal"><div class="icon">&#128161;</div><h3>Learn by building</h3><p>Apply classroom concepts to real problems through hands-on, time-bound challenges.</p></article>
+        <article class="glass-card feature reveal"><div class="icon">&#129309;</div><h3>Collaborate and network</h3><p>Meet students from other colleges, mentors and industry guests.</p></article>
+        <article class="glass-card feature reveal"><div class="icon">&#127942;</div><h3>Recognition</h3><p>Certificates for participants and prizes for winners (details to be announced).</p></article>
+        <article class="glass-card feature reveal"><div class="icon">&#128640;</div><h3>Build your portfolio</h3><p>Showcase projects and problem-solving skills that stand out in placements.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-band" id="stats">
+      <div class="container">
+        <div class="grid grid-4">
+        <div class="stat"><strong class="counter" data-target="8" data-suffix="">0</strong><span>Technical events</span></div>
+        <div class="stat"><strong class="counter" data-target="2" data-suffix="">0</strong><span>Days of competition</span></div>
+        <div class="stat"><strong class="counter" data-target="500" data-suffix="+">0+</strong><span>Expected participants</span></div>
+        <div class="stat"><strong class="counter" data-target="20" data-suffix="+">0+</strong><span>Expected colleges</span></div>
+        </div>
+        <p class="note">Sample targets for demonstration. Replace with official figures before publishing.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">FAQ</span><h2>Quick answers</h2></div>
+        <div class="accordion">
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Who can participate?</button><div class="acc-panel"><p>Engineering students from any college and branch can take part. Event-specific rules are listed on the events page.</p></div></div>
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Is registration free?</button><div class="acc-panel"><p>Fees, if any, will be announced by the organising committee. This website is an academic demonstration and does not collect payments.</p></div></div>
+        <div class="acc-item"><button class="acc-btn" aria-expanded="false">Do I need a team?</button><div class="acc-panel"><p>Some events such as the hackathon are team events; others like the coding competition are individual. Check the events schedule.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>Ready to be part of <span data-fest="name">TECHNOVA</span>?</h2>
+          <p>Choose your events and register in under a minute.</p>
+          <a class="btn" href="register.html">Register Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <a class="brand" href="index.html"><img src="images/logo.png" alt="" width="44" height="44"><span class="brand-text"><strong data-fest="name">TECHNOVA</strong></span></a>
+        <p style="margin-top:1rem"><span data-fest="college">GSSS Institute of Engineering and Technology for Women</span>, Mysuru.<br><span data-fest="department">Department of Computer Science and Engineering</span>.</p>
+      </section>
+      <section>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events schedule</a></li>
+          <li><a href="register.html">Registration</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h4>Get in touch</h4>
+        <ul>
+          <li>Email: fest@example.edu <small>(placeholder)</small></li>
+          <li>Phone: +91 XXXXX XXXXX <small>(placeholder)</small></li>
+          <li>Fest dates: <span data-fest="date">12&ndash;13 March 2027</span> <small>(placeholder)</small></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">&copy; <span data-year>2026</span> <span data-fest="name">TECHNOVA</span> &middot; Academic demonstration for Web Technology Laboratory (BCSL504), Assignment 1 &middot; USN 4GW24CS080</div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/jquery-effects.js"></script>
+</body>
+</html>
